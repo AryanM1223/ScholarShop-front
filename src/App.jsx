@@ -23,7 +23,7 @@ import AdminSettings from './Pages/admin/AdminSettings';
 import AdminReports from './Pages/admin/AdminReports';
 import AdminNotifications from './Pages/admin/AdminNotifications';
 import AdminAuditLogs from './Pages/admin/AdminAuditLogs';
-import AdminProtectedRoute from './components/AdminProtectedRoute';
+import AdminProtectedRoute from './Components/AdminProtectedRoute';
 import MaintenancePage from './Pages/MaintenancePage';
 
 function App() {
