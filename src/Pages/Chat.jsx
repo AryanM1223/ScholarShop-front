@@ -150,7 +150,8 @@ function Chat({buyerId}) {
                     
                     if (userRole === 'buyer') {
                         // Buyer sees: their own messages + seller's messages
-                        shouldInclude = (chatUserId === currentUserId) ; // 1 is seller ID
+                        // (backend already limits this list to messages the buyer sent or received)
+                        shouldInclude = (chatUserId === currentUserId) || (parseInt(chat.recieverId) === currentUserId);
                         console.log(`Buyer filter for chat ${chat.id}:`, {
                             isOwnMessage: chatUserId === currentUserId,
                             isSellerMessage: chatUserId === 1,
@@ -158,7 +159,8 @@ function Chat({buyerId}) {
                         });
                     } else {
                         // Seller sees: their own messages + specific buyer's messages
-                        shouldInclude = (chatUserId === currentUserId) || (chatUserId === buyerUserId);
+                        // only this buyer's thread, not the seller's replies to other buyers
+                        shouldInclude = (chatUserId === buyerUserId) || (parseInt(chat.recieverId) === buyerUserId);
                         console.log(`Seller filter for chat ${chat.id}:`, {
                             isOwnMessage: chatUserId === currentUserId,
                             isBuyerMessage: chatUserId === buyerUserId,
