@@ -17,15 +17,16 @@ const Home = () => {
     fetch(`${import.meta.env.VITE_MAIN_BACKEND_URL}/item/get-all-items`)
       .then((res) => res.json())
       .then((data) => {
-        console.log("API response:", data);
-        if (data.success && Array.isArray(data.data)) {
-          setProducts(data.data.slice(0,8));
-          setLoading(false);
+        // Backend returns a plain array; also accept the older { success, data } shape
+        const items = Array.isArray(data) ? data : Array.isArray(data?.data) ? data.data : null;
+        if (items) {
+          setProducts(items.slice(0, 8));
         } else {
           console.error("Invalid API response:", data);
         }
       })
-      .catch((err) => console.error("Fetch error:", err));
+      .catch((err) => console.error("Fetch error:", err))
+      .finally(() => setLoading(false));
   }, []);
 
   const parseImageUrl = (imageUrl) => {
