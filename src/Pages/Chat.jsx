@@ -364,7 +364,7 @@ function Chat({buyerId}) {
         console.log("Setting up socket connection...");
 
         // Establish socket connection
-        const newSocket = io("${import.meta.env.VITE_CHAT_BACKEND_URL}", {
+        const newSocket = io(`${import.meta.env.VITE_CHAT_BACKEND_URL}`, {
             auth: { token },
             transports: ["websocket", "polling"],
             reconnection: true,

@@ -20,7 +20,7 @@ const ProtectedAdminRoute = ({ children }) => {
     }
 
     try {
-      const res = await fetch('${import.meta.env.VITE_MAIN_BACKEND_URL}/admin/profile', {
+      const res = await fetch(`${import.meta.env.VITE_MAIN_BACKEND_URL}/admin/profile`, {
         headers: {
           'Authorization': `Bearer ${token}`
         }

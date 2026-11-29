@@ -24,8 +24,8 @@ const AdminAnalytics = () => {
       const headers = { Authorization: `Bearer ${token}` };
 
       const [userRes, itemRes, activityRes] = await Promise.all([
-        fetch('${import.meta.env.VITE_MAIN_BACKEND_URL}/admin/analytics/users', { headers }),
-        fetch('${import.meta.env.VITE_MAIN_BACKEND_URL}/admin/analytics/items', { headers }),
+        fetch(`${import.meta.env.VITE_MAIN_BACKEND_URL}/admin/analytics/users`, { headers }),
+        fetch(`${import.meta.env.VITE_MAIN_BACKEND_URL}/admin/analytics/items`, { headers }),
         fetch(`${import.meta.env.VITE_MAIN_BACKEND_URL}/admin/analytics/activity?days=${timeRange}`, { headers })
       ]);
 

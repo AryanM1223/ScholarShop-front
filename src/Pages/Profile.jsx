@@ -17,7 +17,7 @@ const Profile = () => {
       const token = localStorage.getItem("accessToken");
 
       try {
-        const res = await fetch("${import.meta.env.VITE_MAIN_BACKEND_URL}/profile/get-profile",{
+        const res = await fetch(`${import.meta.env.VITE_MAIN_BACKEND_URL}/profile/get-profile`,{
           method: "GET",
           headers:{
             Authorization: `Bearer ${token}`
