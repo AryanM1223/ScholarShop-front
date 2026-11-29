@@ -58,6 +58,8 @@ function Signup() {
           localStorage.setItem("accessToken", resData.accessToken);
           localStorage.setItem("userId", resData.user.id);
           navigate("/");
+        } else {
+          setError(resData.message || "Sign up failed. Please try again.");
         }
       } catch (error) {
         console.log(error)
