@@ -1,8 +1,16 @@
-# React + Vite
+# ScholarShop - Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+React + Vite frontend for ScholarShop, a campus marketplace where students buy and sell items and chat with each other in real time.
 
-Currently, two official plugins are available:
+**Live:** https://scholar-shop-front-haf7.vercel.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Related repos
+- Backend API: https://github.com/AryanM1223/ScholarSchop-2.0
+- Chat service: https://github.com/AryanM1223/ScholarShop-chat
+
+## Run locally
+```bash
+npm install
+cp .env.example .env   # set VITE_MAIN_BACKEND_URL and VITE_CHAT_BACKEND_URL
+npm run dev
+```
