@@ -11,7 +11,6 @@ import AvailableBuyers from './Pages/AvailableBuyers';
 import { useState } from 'react';
 import UpdateItem from './Pages/UpdateItem';
 import CategoryProductsPage from './Pages/Category';
-import AboutUs from './Pages/AboutUs'; 
 import AuthSuccess from "./Pages/AuthSuccess";
 import FeedbackPage from './Pages/Feedback';
 import AdminLogin from './Pages/admin/AdminLogin';
@@ -34,7 +33,6 @@ function App() {
     <Router>
       <Routes>
         <Route path="/signup" element={<Signup />} />
-        <Route path="/about" element={<AboutUs />} />
         <Route path="/login" element={<Login />} />
         <Route path="/" element={<Home />} />
         <Route path="/post" element={<Post />} />

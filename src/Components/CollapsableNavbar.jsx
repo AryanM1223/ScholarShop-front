@@ -6,7 +6,7 @@ import abtus from "../assets/Users.svg";
 import feedback from "../assets/write.svg";
 import logout from "../assets/Logout.svg";
 import { Bars3Icon } from "@heroicons/react/24/solid";
-import { HomeIcon, LogOutIcon, PenLineIcon, User2, UsersRound } from "lucide-react"
+import { HomeIcon, LogOutIcon, PenLineIcon, User2 } from "lucide-react"
 import { Link } from "react-router-dom";
 
 function CollapsableNavbar() {
@@ -51,7 +51,6 @@ function CollapsableNavbar() {
 
           <NavItem icon={HomeIcon} label="Home" href="/" />
           <NavItem icon={User2} label="My Profile" href="/profile"/>
-          <NavItem icon={UsersRound} label="About Us" href="/about"/>
           <NavItem icon={PenLineIcon} label="Feedback" href="/feedback"/>
           <button
             onClick={handleLogout}
